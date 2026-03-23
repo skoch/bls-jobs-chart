@@ -1,0 +1,245 @@
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+.presets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.viewToggle {
+  display: flex;
+  gap: 8px;
+}
+
+.presetButton {
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 2px;
+  background-color: #fff;
+  color: #666;
+  font-family: var(--font-ibm-plex-mono), monospace;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.presetButton:hover {
+  border-color: #333;
+  color: #333;
+}
+
+.presetButtonActive {
+  background-color: #1a1a1a;
+  border-color: #1a1a1a;
+  color: #fff;
+}
+
+.presetButtonActive:hover {
+  background-color: #333;
+  border-color: #333;
+  color: #fff;
+}
+
+.chartContainer {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 2px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e0e0e0;
+  border-top: 3px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+  color: #ef4444;
+}
+
+.retryButton {
+  padding: 8px 16px;
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 1px solid #1a1a1a;
+  border-radius: 2px;
+  cursor: pointer;
+  font-family: var(--font-ibm-plex-mono), monospace;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.retryButton:hover {
+  background-color: #333;
+  border-color: #333;
+}
+
+.footer {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.source {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 4px 0;
+}
+
+.link {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.note {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+}
+
+.tooltip {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 2px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tooltipTitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #1a1a1a;
+}
+
+.tooltipValue {
+  font-size: 14px;
+  margin: 0 0 4px 0;
+  color: #333;
+}
+
+.tooltipDetail {
+  font-size: 12px;
+  margin: 0;
+  color: #666;
+}
+
+@media (prefers-color-scheme: dark) {
+  .title {
+    color: #ededed;
+  }
+
+  .subtitle {
+    color: #999;
+  }
+
+  .presetButton {
+    background-color: #1a1a1a;
+    border-color: #333;
+    color: #999;
+  }
+
+  .presetButton:hover {
+    border-color: #ededed;
+    color: #ededed;
+  }
+
+  .presetButtonActive {
+    background-color: #ededed;
+    border-color: #ededed;
+    color: #1a1a1a;
+  }
+
+  .chartContainer {
+    background-color: #1a1a1a;
+  }
+
+  .source {
+    color: #999;
+  }
+
+  .note {
+    color: #666;
+  }
+
+  .tooltip {
+    background-color: #1a1a1a;
+    border-color: #333;
+  }
+
+  .tooltipTitle {
+    color: #ededed;
+  }
+
+  .tooltipValue {
+    color: #ccc;
+  }
+
+  .tooltipDetail {
+    color: #999;
+  }
+}

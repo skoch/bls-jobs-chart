@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BLS Jobs Chart
+
+A web application that visualizes U.S. employment data from the Bureau of Labor Statistics (BLS) API. View monthly job creation trends and total employment levels through interactive charts.
+
+## Features
+
+- **Monthly Job Creation**: View month-over-month changes in nonfarm payroll employment
+- **Employment Levels**: Toggle to see total employment figures over time
+- **Time Range Presets**: Quick filters for 2 years, since 2022, since 2021, since COVID (2020), and 10 years
+- **Interactive Charts**: Hover for detailed tooltips with exact figures
+- **Color-Coded Bars**: Green for job gains, red for job losses
+
+## Tech Stack
+
+- [Next.js](https://nextjs.org) 16 (App Router)
+- [React](https://react.dev) 19
+- [TypeScript](https://www.typescriptlang.org)
+- [Recharts](https://recharts.org) for data visualization
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+yarn install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Run the development server:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+yarn dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-## Learn More
+## Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `BLS_API_KEY` | No | BLS API registration key. Increases daily query limit from 25 to 500. [Register here](https://data.bls.gov/registrationEngine/) |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Data Source
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Employment data is sourced from the [U.S. Bureau of Labor Statistics](https://www.bls.gov/ces/) Current Employment Statistics (CES) program.
 
-## Deploy on Vercel
+- **Series ID**: CES0000000001
+- **Metric**: Total Nonfarm Employment, Seasonally Adjusted
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+yarn dev      # Start development server
+yarn build    # Create production build
+yarn start    # Run production server
+yarn lint     # Run ESLint
+```
+
+## License
+
+MIT
